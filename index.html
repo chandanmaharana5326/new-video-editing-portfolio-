@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#11110f">
+<title>CHANDAN EDITZ — Video Editor & Visual Storyteller</title>
+<style>
+:root{--bg:#11110f;--paper:#eeeae2;--muted:#aaa69d;--line:#414039;--accent:#d4ff3f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--paper);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1440px,92%);margin:auto}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+.logo{font-weight:900;font-size:19px;letter-spacing:-.06em}.logo span{color:var(--accent)}nav{display:flex;gap:30px;color:var(--muted)}.availability{color:var(--accent)}
+.hero{padding:76px 0 42px}.eyebrow,.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(64px,13vw,190px);line-height:.78;letter-spacing:-.095em;margin:26px 0 30px;font-weight:900;text-transform:uppercase}
+h1 .outline{color:transparent;-webkit-text-stroke:1px var(--paper)}
+.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:30px}.intro{max-width:430px;color:var(--muted);font-size:14px;line-height:1.7}.scroll{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent)}
+.feature{margin:32px 0 105px;position:relative;overflow:hidden;background:#222;border:1px solid #57564e}
+.feature video,.feature iframe{width:100%;height:min(68vw,680px);min-height:340px;display:block;background:#252525}
+.feature:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,rgba(0,0,0,.82),transparent);pointer-events:none}
+.feature-copy{position:absolute;left:5%;bottom:7%;z-index:1;pointer-events:none}.feature-copy small{letter-spacing:.2em;font-size:10px;color:var(--accent)}.feature-copy h2{font-size:clamp(38px,7vw,86px);letter-spacing:-.07em;line-height:.9;margin:14px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:30px}.section-head h2{font-size:clamp(38px,7vw,78px);letter-spacing:-.08em;margin:8px 0 0}.section-head p{font-size:11px;color:var(--muted);letter-spacing:.12em}
+.category{margin:0 0 82px}.category-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:22px}.category-head h3{font-size:clamp(25px,4vw,42px);letter-spacing:-.06em;margin:0}.category-head span{font-size:10px;color:var(--muted);letter-spacing:.13em;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:38px 24px}
+.project{min-width:0}.video-frame{position:relative;overflow:hidden;background:#292a26;border:1px solid #393a34;aspect-ratio:16/9}
+.video-frame video,.video-frame iframe{width:100%;height:100%;display:block;object-fit:cover;background:#222;border:0}
+.project-info{display:flex;justify-content:space-between;gap:15px;padding-top:13px}.project-info h4{font-size:19px;letter-spacing:-.04em;margin:0 0 7px;font-weight:600}.project-info p{font-size:10px;color:var(--muted);letter-spacing:.13em;text-transform:uppercase;margin:0}.number{color:var(--accent);font-size:12px}
+.about{margin:140px 0 110px;display:grid;grid-template-columns:1fr 1fr;gap:40px;border-top:1px solid var(--line);padding-top:28px}.about h2{font-size:clamp(45px,8vw,100px);letter-spacing:-.085em;line-height:.86;margin:0}.about p{color:var(--muted);font-size:16px;line-height:1.8;max-width:560px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.tags span{border:1px solid var(--line);border-radius:30px;padding:10px 14px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.contact{background:var(--accent);color:#171813;padding:65px 6%;margin:0 calc((92vw - min(1440px,92vw))/ -2)}.contact small{letter-spacing:.17em;text-transform:uppercase}.contact h2{font-size:clamp(48px,10vw,130px);letter-spacing:-.09em;line-height:.83;margin:25px 0}.contact-links{display:flex;flex-wrap:wrap;gap:24px}.contact a{display:inline-block;border-bottom:1px solid #171813;padding-bottom:8px;font-weight:bold;font-size:13px}
+footer{display:flex;justify-content:space-between;gap:20px;padding:25px 0;font-size:10px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:700px){header{height:68px}nav{gap:12px;font-size:9px}.availability{display:none}.hero{padding-top:60px}.hero-bottom{align-items:start;flex-direction:column}.feature{margin-bottom:75px}.feature video,.feature iframe,.drive-feature-link{height:62vw;min-height:260px}.grid{grid-template-columns:1fr;gap:30px}.about{grid-template-columns:1fr;margin:90px 0}.contact{padding:50px 5%}footer{flex-direction:column}}
+
+\n</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="logo" href="#">CHANDAN<span>.</span>EDITZ</a>
+<nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="availability">● Available for projects</div>
+</header>
+<main>
+<section class="hero">
+<div class="eyebrow">Independent video editor & visual storyteller / India</div>
+<h1>Frames<br><span class="outline">that</span> feel.</h1>
+<div class="hero-bottom">
+<p class="intro">I turn raw moments into visual stories with rhythm, emotion and detail. Explore selected edits across cinematic films, events, reels and colour grading.</p>
+<div class="scroll">↓ Scroll to explore / 2026</div>
+</div>
+</section>
+
+<section class="feature" aria-label="Featured film: Mumbai">
+<iframe src="https://drive.google.com/file/d/1BClsAr_z0SAT9AsBMCCcIuMEOvEsoWm1/preview"
+  allow="autoplay; fullscreen" allowfullscreen loading="lazy"
+  title="Mumbai — featured film"
+  style="width:100%;height:min(68vw,680px);min-height:340px;border:0;display:block;background:#252525"></iframe>
+<div class="feature-copy"><small>01 / FEATURED PROJECT — PERSONAL PICK</small><h2>Mumbai.<br>In motion.</h2></div>
+</section>
+
+<section id="work">
+<div class="section-head">
+<div><p>SELECTED PROJECTS / 2026</p><h2>Selected work<span style="color:var(--accent)">.</span></h2></div>
+<p>07 FILMS</p>
+</div>
+
+<div class="category">
+<div class="category-head"><h3>Colour grading</h3><span>02 projects</span></div>
+<div class="grid">
+<article class="project"><div class="video-frame"><iframe src="https://drive.google.com/file/d/1I_CQwivNPsZ6JMsrmC3KW1U7OSuFkFRK/preview" title="CL 01 — Colour grading" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div><div class="project-info"><div><h4>CL — 01</h4><p>Colour Grading</p></div><span class="number">02</span></div></article>
+<article class="project"><div class="video-frame"><iframe src="https://drive.google.com/file/d/1br3wVcOT8930R760gE5A0N2GyTQ7hjsx/preview" title="CL 02 — Colour grading" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div><div class="project-info"><div><h4>CL — 02</h4><p>Colour Grading</p></div><span class="number">03</span></div></article>
+</div>
+</div>
+
+<div class="category">
+<div class="category-head"><h3>Events & celebrations</h3><span>03 projects</span></div>
+<div class="grid">
+
+<article class="project"><div class="video-frame"><iframe src="https://drive.google.com/file/d/156-170lwiXdJT1pPiRBYeeBn3VdIDe57/preview" title="Anniversary Reel" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div><div class="project-info"><div><h4>Anniversary Reel</h4><p>Event / Social Reel</p></div><span class="number">04</span></div></article>
+<article class="project"><div class="video-frame"><iframe src="https://drive.google.com/file/d/1CTGUN8xmt3fWynE4DRAzT22aDwsfKF92/preview" title="Dina — Temple Reel" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div><div class="project-info"><div><h4>Dina — Temple Reel</h4><p>Event / Cinematic Reel</p></div><span class="number">05</span></div></article>
+<article class="project"><div class="video-frame"><iframe src="https://drive.google.com/file/d/1drkmOW3dYPHDxrbBRtbhHucFHyan7u40/preview" title="Hemanth — Teaser" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div><div class="project-info"><div><h4>Hemanth — Teaser</h4><p>Wedding Teaser</p></div><span class="number">06</span></div></article>
+</div>
+</div>
+
+<div class="category">
+<div class="category-head"><h3>Reels & short-form</h3><span>03 projects</span></div>
+<div class="grid">
+<article class="project"><div class="video-frame"><iframe src="https://drive.google.com/file/d/1D6lPNHrv4T9pUd1CRy_nymPzFrVHnSt6/preview" title="AR — Social Reel" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div><div class="project-info"><div><h4>AR</h4><p>Social Reel</p></div><span class="number">07</span></div></article>
+
+
+</div>
+</div>
+</section>
+
+<section id="about" class="about">
+<div><p class="kicker">A LITTLE ABOUT ME</p><h2>Make it<br>mean<br>something.</h2></div>
+<div><p>I'm Chandan — a video editor and cinematographer focused on creating engaging visual stories. From event films and wedding teasers to short-form reels and colour grading, I bring every project together with care for timing, mood and detail.</p><div class="tags"><span>Video Editing</span><span>Cinematography</span><span>Wedding Films</span><span>Event Films</span><span>Colour Grading</span><span>Reels & Shorts</span></div></div>
+</section>
+
+<section id="contact" class="contact">
+<small>Have a story worth telling?</small>
+<h2>Let's make<br>something<br>memorable.</h2>
+<div class="contact-links">
+<a href="https://wa.me/917606805326" target="_blank" rel="noopener">WHATSAPP: +91 76068 05326 ↗</a>
+<a href="mailto:chandanmaharana5326@gmail.com">EMAIL: CHANDANMAHARANA5326@GMAIL.COM ↗</a>
+</div>
+</section>
+</main>
+<footer><span>© 2026 CHANDAN EDITZ</span><span>Independent creative practice</span><span>Designed to tell stories</span></footer>
+</div>
+</body>
+</html>
